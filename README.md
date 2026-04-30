@@ -265,11 +265,6 @@ This project has three publishable technical contributions:
 MS Information Management — University of Illinois Urbana-Champaign  
 [LinkedIn](https://www.linkedin.com/in/tejas-jaggi-a55134221) · [Portfolio](https://tejas-jaggi.github.io/) · [GitHub](https://github.com/tejas-jaggi/)
 
----
-
-## 📄 License
-
-This project is for academic and portfolio purposes. Please contact the author before reuse.
 
 ---
 
